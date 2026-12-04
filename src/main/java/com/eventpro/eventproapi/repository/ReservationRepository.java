@@ -43,7 +43,7 @@ public interface ReservationRepository extends JpaRepository<Reservation, Long> 
     List<Reservation> findReser(@Param("statut")StatutReservation statutReservation,
     @Param("email")String email,
     @Param("name")String name,
-    @Param("quantite")Integer quantite
+    @Param("min")Integer min
 );}
 
 
