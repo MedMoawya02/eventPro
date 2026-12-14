@@ -16,6 +16,9 @@ public abstract class User {
     @Column(nullable = false,unique = true)
     private String email;
 
+
+    @Column(nullable = false)
+    private String password;
     public void login() {}
     public void logout() {}
 }

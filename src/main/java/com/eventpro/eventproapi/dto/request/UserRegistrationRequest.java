@@ -14,8 +14,11 @@ public class UserRegistrationRequest {
 private   String email;
 @NotNull(message = "Le role est requis")
     private String role;
+@NotNull
+private String password;
 //champ pour client
 private String phone;
+
 //champs pour l'organisateur
 private String organisationName;
 }
